@@ -1,0 +1,10 @@
+fun main(){
+    println("Hello World!");
+    println(4* (5 + 5));
+    test();
+    println("HI");
+}
+
+fun test(){
+    println("TEST!");
+}
